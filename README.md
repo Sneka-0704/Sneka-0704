@@ -32,7 +32,6 @@ efficient technology solutions.
 Electronics and Communication Engineering  
 Kongu Engineering College  
 
-**CGPA:** 8.52 / 10
 
 ### Research & Publication
 
