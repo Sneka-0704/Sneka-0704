@@ -56,8 +56,6 @@ Conference on PECTEAM, 2024.
 
 ### Automation & Quality Engineering
 
-### Automation Engineering
-
 - Exploring software automation
 - Learning Python and automation frameworks
 - Exploring AI-driven automation
@@ -71,6 +69,8 @@ Conference on PECTEAM, 2024.
 Open to technical collaborations, knowledge exchange 
 and opportunities to explore emerging technologies.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sneka-varshini-7aa5362a6/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snekavasrhini07@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Sneka--0704-181717?style=for-the-badge&logo=github)](https://github.com/Sneka-0704)
 
 ---
