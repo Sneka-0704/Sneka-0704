@@ -1,10 +1,80 @@
-- 👋 Hi, I’m @Sneka-0704
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
 
-<!---
-Sneka-0704/Sneka-0704 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<div align="center">
+
+# SNEKA VARSHINI V
+
+</div>
+
+---
+
+## ⚡ Professional Overview
+
+A technology professional with an academic foundation in 
+Electronics and Communication Engineering and professional 
+experience across SAP FICO, enterprise financial systems 
+and automation engineering.
+
+My professional journey reflects a continuous evolution 
+from enterprise business processes towards software 
+automation, intelligent systems and modern engineering 
+practices.
+
+Currently expanding my technical capabilities in Cloud 
+Computing, DevOps and infrastructure automation, with a 
+strong interest in building scalable, reliable and 
+efficient technology solutions.
+
+---
+
+## 🎓 Academic Credentials
+
+**Bachelor of Engineering (Hons.)**  
+Electronics and Communication Engineering  
+Kongu Engineering College  
+
+**CGPA:** 8.52 / 10
+
+### Research & Publication
+
+**Enhanced Framework for Concurrent Correction and 
+Segmentation in Retinal OCT**
+
+Co-authored and presented at the 8th International 
+Conference on PECTEAM, 2024.
+
+---
+
+## 💼 Professional Journey
+
+**Kaar Technologies**
+
+### Enterprise Technology — SAP FICO
+
+- Enterprise financial systems and business processes
+- SAP FICO functional exposure
+- Financial application workflows
+- Enterprise application integration
+
+### Automation & Quality Engineering
+
+### Automation Engineering
+
+- Exploring software automation
+- Learning Python and automation frameworks
+- Exploring AI-driven automation
+- Improving workflow efficiency
+
+---
+
+
+## 🤝 Connect With Me
+
+Open to technical collaborations, knowledge exchange 
+and opportunities to explore emerging technologies.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Sneka--0704-181717?style=for-the-badge&logo=github)](https://github.com/Sneka-0704)
+
+---
+
+
+
